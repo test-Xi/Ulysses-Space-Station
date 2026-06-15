@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/menu.unity
+    guid: ee0e466a31a716741a02061c137426c8
+  - enabled: 1
+    path: Assets/Scenes/CampaignA.unity
+    guid: 0b00f031ea490be4593919e1b9b1a41e
+  - enabled: 1
+    path: Assets/Scenes/Tutorial.unity
+    guid: 42dcba23583776d4ea1a1813a017b5e0
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 449eff3cf67ea004bb0016431420a562,
+      type: 2}
